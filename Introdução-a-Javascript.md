@@ -16,7 +16,7 @@ Interação entre pessoas e sistemas. No caso, quando há uma ação e reação 
 **Validação de Formulários**
 
 Validação dos dados inseridos pelos usuários através de formulários. 
-A verificação ocorre ainda no browser, antes do envio dos dados ao servidor para processamento/armazenamento. Além de ser mais eficiente, evita que o formulário seja recarregado e retornado vazio. Afinal é super legal preencher 2348 campos, esquecer de algum obrigatório e ser obrigada a preencher todos os campos novamente. -N
+A verificação ocorre ainda no browser, antes do envio dos dados ao servidor para processamento/armazenamento. Além de ser mais eficiente, evita que o formulário seja recarregado e retornado vazio. Afinal é super legal preencher 2348 campos, esquecer de algum obrigatório e ser obrigada a preencher todos os campos novamente. #sqn
 
 ![](http://3.bp.blogspot.com/-4gO-6j8KirM/UbPypqqpKaI/AAAAAAAAAdo/ufPdHapfxmE/s1600/Nooo.jpg)
 
