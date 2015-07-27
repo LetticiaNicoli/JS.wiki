@@ -86,3 +86,10 @@ Diferenças-chave entre o Java e o JavaScript:
   + O código Java precisa ser compilado, ao passo que os códigos JavaScript estão totalmente em texto.
   + Eles requerem plug-ins diferentes.
 
+
+----
+*Itens faltantes:
+
+- ECMAScript
+- Ferramentas
+- Mercado Atual
