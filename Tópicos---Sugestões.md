@@ -15,7 +15,6 @@
 - Libraries
 - Frameworks
 - Web
-- Desktop
 - Mobile (Cordova, etc)
 - Open source
 - Padrão de Mercado
