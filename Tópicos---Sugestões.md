@@ -1,0 +1,26 @@
+- Scripting
+- Manipulação
+- Dinâmico
+- Client
+- Server
+- Elementos DOM
+- HTML5
+- Estático
+- Browser engines (**comportamentos diferentes (hoisting no SpiderMonkey)) 
+- Postback / Reload
+- JSON
+- AJAX
+- Assíncrono
+- Modern web
+- Libraries
+- Frameworks
+- Web
+- Desktop
+- Mobile (Cordova, etc)
+- Open source
+- Padrão de Mercado
+- Ferramentas(Gulp, grunt, bower, etc)
+- Banco de dados (Mongo, etc)
+- Testing (Karma, etc)
+- MEAN
+- BeMEAN
