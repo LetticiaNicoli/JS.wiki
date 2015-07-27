@@ -1,5 +1,3 @@
-**Duração:** 30 min
-
 **Objetivo:** Introdução Javascript
 
 - Breve explicação de HTML e CSS para contextualizar a necessidade da existência do JS
