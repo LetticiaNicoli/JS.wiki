@@ -26,8 +26,10 @@
 
    + Case Sensitive
 
-- Javascript não é Java
-
 - Exemplo Hello World
   + Console Chrome (alert + prompt)
+
+- Javascript não é Java
+
+
 
