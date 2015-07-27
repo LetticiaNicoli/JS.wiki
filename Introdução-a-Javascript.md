@@ -67,6 +67,10 @@ alert(qualquercoisa);
 Apesar da linguagem ter sido criada seguindo o paradigma de programação Estruturada, ela também pode ser programada no paradigma Orientado à Objetos (OO). 
 
 
+**Hello World**
+
+https://goo.gl/vNN86I
+
 
 ### ATENÇÃO
 
@@ -81,3 +85,4 @@ Diferenças-chave entre o Java e o JavaScript:
   + Java cria aplicações executadas em uma máquina virtual ou em um browser, ao passo que o código JavaScript é executado apenas em um browser.
   + O código Java precisa ser compilado, ao passo que os códigos JavaScript estão totalmente em texto.
   + Eles requerem plug-ins diferentes.
+
