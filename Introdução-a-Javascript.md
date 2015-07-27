@@ -93,3 +93,4 @@ Diferenças-chave entre o Java e o JavaScript:
 - ECMAScript
 - Ferramentas
 - Mercado Atual
+- Referências
