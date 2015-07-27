@@ -22,7 +22,7 @@
    
    + Client-Side
 
-   + Fortemente/Fracamente Tipada
+   + Fracamente/Dinamicamente Tipada
 
    + Estruturada/Orientada à Objetos 
 
