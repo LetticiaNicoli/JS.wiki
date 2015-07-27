@@ -28,7 +28,7 @@ Para isso podemos utilizar uma combinação muito legal de HTML, JS, CSS e DOM, 
 
 **Dinamismo**
 
-Com o JS é possível atualizar o conteúdo de partes específicas da página sem precisar de dar reload na página inteira. Isso ocorre graças a técnica de programação AJAX, que une HTML, CSS, XML/JSON e JS em conjunto com alguma outra tecnologia server side  + banco de dados. 
+Com o JS é possível atualizar o conteúdo de partes específicas da página sem precisar dar reload na página inteira. Isso ocorre graças a técnica de programação AJAX, que une HTML, CSS, XML/JSON e JS em conjunto com alguma outra tecnologia server-side  + banco de dados. 
 
 
 
@@ -49,7 +49,7 @@ Quando declaramos uma variável não definimos qual o tipo dela (int, bool, etc)
 var qualquerCoisa= 10;
 qualquerCoisa = "JSGirls";
 
-**Obs.:** A variável nome não tem tipo definido, mas recebeu conteúdo do tipo int e depois string;
+**Obs.:** A variável qualquerCoisa não tem tipo definido, mas recebeu conteúdo do tipo int e depois string;
 
 
 **Case Sensitive**
