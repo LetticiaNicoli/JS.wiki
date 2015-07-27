@@ -29,3 +29,55 @@ Para isso podemos utilizar uma combinação muito legal de HTML, JS, CSS e DOM, 
 **Dinamismo**
 
 Com o JS é possível atualizar o conteúdo de partes específicas da página sem precisar de dar reload na página inteira. Isso ocorre graças a técnica de programação AJAX, que une HTML, CSS, XML/JSON e JS em conjunto com alguma outra tecnologia server side  + banco de dados. 
+
+
+
+Um pouco sobre as **principais características**:
+
+
+**Client-Side**
+
+Sua execução ocorre diretamente no browser, independente do servidor. Não necessita ser compilada ! 
+
+
+**Fracamente/Dinamicamente Tipada**
+
+Quando declaramos uma variável não definimos qual o tipo dela (int, bool, etc). Isso permite o armazenamento da informação que quisermos, pois não é definido na declaração. É também considerado dinamicamente tipada pois durante a execução podem alterar o tipo de dados contido em uma variável.
+
+**Exemplo:**
+
+var qualquerCoisa= 10;
+qualquerCoisa = "JSGirls";
+
+**Obs.:** A variável nome não tem tipo definido, mas recebeu conteúdo do tipo int e depois string;
+
+
+**Case Sensitive**
+
+Em JS deve-se respeitar as letras maiúsculas e as minúsculas. 
+
+**Exemplo:** 
+var qualquerCoisa = "JS";
+var qualquercoisa = "GIRLS";
+alert(qualquercoisa);
+
+
+**Estruturada/Orientada à Objetos** 
+
+Apesar da linguagem ter sido criada seguindo o paradigma de programação Estruturada, ela também pode ser programada no paradigma Orientado à Objetos (OO). 
+
+
+
+### ATENÇÃO
+
+Inicialmente o nome **JavaScript** foi motivo de confusão devido a semelhança com o nome da linguagem Java, mas essas duas tecnologias não estão diretamente relacionadas. Ou seja, JavaScript não é uma implementação especial do Java. Ok !?
+
+Assim como o próprio site do [Java](http://www.java.com/pt_BR/download/faq/java_javascript.xml) diz:
+
+A linguagem de programação JavaScript, desenvolvida pela Netscape, Inc., não faz parte da plataforma Java.
+
+Diferenças-chave entre o Java e o JavaScript:
+  + Java é uma linguagem de programação OOP, ao passo que Java Script é uma linguagem de scripts OOP.
+  + Java cria aplicações executadas em uma máquina virtual ou em um browser, ao passo que o código JavaScript é executado apenas em um browser.
+  + O código Java precisa ser compilado, ao passo que os códigos JavaScript estão totalmente em texto.
+  + Eles requerem plug-ins diferentes.
