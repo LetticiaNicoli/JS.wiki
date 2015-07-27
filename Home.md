@@ -30,8 +30,6 @@
 
 - Javascript não é Java
 
-- Curiosidade (Mozilla)
-
 - Exemplo Hello World
   + Console Chrome (alert + prompt)
 
