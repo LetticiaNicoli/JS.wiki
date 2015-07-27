@@ -19,3 +19,13 @@ Validação dos dados inseridos pelos usuários através de formulários.
 A verificação ocorre ainda no browser, antes do envio dos dados ao servidor para processamento/armazenamento. Além de ser mais eficiente, evita que o formulário seja recarregado e retornado vazio. Afinal é super legal preencher 2348 campos, esquecer de algum obrigatório e ser obrigada a preencher todos os campos novamente. -N
 
 ![](http://3.bp.blogspot.com/-4gO-6j8KirM/UbPypqqpKaI/AAAAAAAAAdo/ufPdHapfxmE/s1600/Nooo.jpg)
+
+
+**Controle de Comportamento e Personalização da Página** 
+
+O comportamento dos elementos bem como a formatação do layout da página podem ser controlados via scripts. Como por exemplo, definir alguma ação quando o usuário clicar, digitar, selecionar e etc.
+Para isso podemos utilizar uma combinação muito legal de HTML, JS, CSS e DOM, o famoso **DHTML**. Que deixou de ser tão falado assim com a chegada do HTML5 que também é utilizado para se referir a união de toda essa galerinha.
+
+**Dinamismo**
+
+Com o JS é possível atualizar o conteúdo de partes específicas da página sem precisar de dar reload na página inteira. Isso ocorre graças a técnica de programação AJAX, que une HTML, CSS, XML/JSON e JS em conjunto com alguma outra tecnologia server side  + banco de dados. 
