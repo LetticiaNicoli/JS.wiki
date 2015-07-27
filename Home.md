@@ -32,6 +32,6 @@
 
 - Curiosidade (Mozilla)
 
-- Exemplo Hello JSGirl
+- Exemplo Hello World
   + Console Chrome (alert + prompt)
 
